@@ -6,6 +6,8 @@ https://holymanzion.github.io/endinov-games/
 - Nagara Witch privacy policy: https://holymanzion.github.io/endinov-games/nagara-witch/privacy/
 - Nagara Witch terms of use: https://holymanzion.github.io/endinov-games/nagara-witch/terms/
 - Nagara Witch version file: https://holymanzion.github.io/endinov-games/nagara-witch/version.json
+- The Forest Remembers privacy policy: https://holymanzion.github.io/endinov-games/the-forest-remembers/privacy/
+- The Forest Remembers terms of use: https://holymanzion.github.io/endinov-games/the-forest-remembers/terms/
 
 These pages are generated from the texts the game itself shows under Settings.
 
